@@ -84,7 +84,7 @@ krishna = {
 
 ---
 
-### 🔹 [Multi-Model Food Classification & Nutritional Analysis](https://github.com/krishna-gunda/YOUR-REPO-LINK)&nbsp; [![Live Demo](https://img.shields.io/badge/Live%20Demo-00C853?style=flat-square&logo=render&logoColor=white)](https://multi-model-food-classification-v5we.onrender.com/))
+### 🔹 [Multi-Model Food Classification & Nutritional Analysis](https://github.com/krishna-gunda/YOUR-REPO-LINK)&nbsp; [![Live Demo](https://img.shields.io/badge/Live%20Demo-00C853?style=flat-square&logo=render&logoColor=white)](https://multi-model-food-classification-v5we.onrender.com/)
 
 > 34-class food image classifier using CNN, VGG16, and ResNet50 — with a Streamlit UI
 
