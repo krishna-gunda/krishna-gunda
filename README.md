@@ -12,10 +12,10 @@
 
 </div>
 
-> 🎓 Final-year B.Tech student in **AI & Machine Learning** @ Joginpally B.R. Engineering College (CGPA: 8.0)  
-> 💼 **Data Scientist Intern** @ Vihara Tech — building real-world ML pipelines, REST APIs & analytics solutions  
-> 🔍 Actively exploring **Generative AI, LLMs, and RAG-based systems**  
-> 🚀 Passionate about turning raw data into intelligent, deployable AI products  
+> 🎓 Final-year B.Tech student in **AI & Machine Learning** @ Joginpally B.R. Engineering College (CGPA: 8.0/10)  
+> 💼 **Data Scientist Intern** @ Vihara Tech — building ML pipelines, REST APIs & NLP/CV solutions  
+> 🤖 Hands-on with **RAG systems, LangChain, LangGraph & Vector Databases**  
+> 🚀 Turning raw data into intelligent, deployable AI products  
 
 ---
 
@@ -24,10 +24,10 @@
 ```python
 krishna = {
     "role"       : "AI/ML Engineer & Data Scientist",
-    "focus"      : ["Machine Learning", "Deep Learning", "NLP", "Computer Vision"],
-    "building"   : "End-to-end ML pipelines → deployed AI applications",
-    "exploring"  : ["Generative AI", "LLMs", "RAG Systems", "MLOps"],
-    "open_to"    : "Fresher / Entry-level roles in Data Science & AI/ML"
+    "focus"      : ["Generative AI", "RAG Systems", "Machine Learning", "Computer Vision", "NLP"],
+    "building"   : "End-to-end ML pipelines → deployed, production-ready AI applications",
+    "tools"      : ["LangChain", "LangGraph", "ChromaDB", "Groq LLM", "Hugging Face", "MLflow", "DVC"],
+    "open_to"    : "Fresher / Entry-level roles in AI Engineering & Data Science"
 }
 ```
 
@@ -35,98 +35,99 @@ krishna = {
 
 ## 🛠️ Tech Stack
 
-### Languages & Core
+### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+
+### GenAI & NLP
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black)
+![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq%20LLM-F55036?style=for-the-badge&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-6f42c1?style=for-the-badge&logoColor=white)
+![NLTK](https://img.shields.io/badge/NLTK-009900?style=for-the-badge&logoColor=white)
 
 ### Machine Learning
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-EA4335?style=for-the-badge&logo=xgboost&logoColor=white)
 
 ### Deep Learning & Computer Vision
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
-### APIs & Deployment
+### MLOps, APIs & Deployment
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![DVC](https://img.shields.io/badge/DVC-13ADC7?style=for-the-badge&logo=dvc&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 
-### GenAI & NLP
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black)
-![LLM](https://img.shields.io/badge/LLM%20%26%20RAG-6f42c1?style=for-the-badge&logo=openai&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-009900?style=for-the-badge&logoColor=white)
-
-### DevOps & Tools
+### Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔹 [AI-Powered Customer Retention Prediction System](https://github.com/krishna-gunda/YOUR-REPO-LINK) &nbsp; [![Live Demo](https://img.shields.io/badge/Live%20Demo-00C853?style=flat-square&logo=render&logoColor=white)](https://ai-powered-customer-retention-prediction-ld42.onrender.com/)
+### 🔹 Multi-Agent Banking Assistant — RAG-Based Question Answering System
 
-> End-to-end churn prediction with explainable AI — deployed as a REST API
+> Enterprise-grade Retrieval-Augmented Generation app answering queries across 7 banking departments
 
-- Built ensemble models (Logistic Regression, Random Forest, SVM, **XGBoost**) for customer churn prediction
-- Applied **SHAP** explainability to interpret and communicate model decisions
-- Deployed a **Flask REST API** containerized with **Docker** for production-grade inference
-- Managed full lifecycle with Git, GitHub, and CI/CD
+- Built a full RAG pipeline — document ingestion, text chunking, embedding generation, **ChromaDB** vector storage, and Top-K semantic retrieval — using **LangChain**, **Groq LLM**, and **Hugging Face Embeddings**
+- Powers Q&A across 7 department-specific knowledge bases: Account Opening, Credit Cards, Customer Service, Fraud Detection, Insurance, Loans, and Reception
+- Designed a **Flask** web app with a navy/gold banking-themed UI for real-time, context-aware querying
+- Extended with **voice support** — Groq Whisper for speech-to-text and gTTS for text-to-speech
 
-`Python` `XGBoost` `Flask` `SHAP` `Docker` `REST API`
-
----
-
-### 🔹 [Multi-Model Food Classification & Nutritional Analysis](https://github.com/krishna-gunda/YOUR-REPO-LINK)&nbsp; [![Live Demo](https://img.shields.io/badge/Live%20Demo-00C853?style=flat-square&logo=render&logoColor=white)](https://multi-model-food-classification-v5we.onrender.com/)
-
-> 34-class food image classifier using CNN, VGG16, and ResNet50 — with a Streamlit UI
-
-- Designed and trained **CNN, VGG16, ResNet50** for 34-class food image classification
-- Applied **transfer learning**, image augmentation, and preprocessing with OpenCV & TensorFlow
-- Evaluated with Accuracy, Precision, Recall, F1-score, and Confusion Matrix
-- Built an interactive **Streamlit app** for real-time food recognition and nutritional analysis
-
-`TensorFlow` `PyTorch` `CNN` `VGG16` `ResNet50` `Streamlit` `OpenCV`
+`Python` `LangChain` `ChromaDB` `Groq LLM` `Hugging Face Embeddings` `Flask` `RAG`
 
 ---
 
+### 🔹 [Multi-Model Food Classification & Nutritional Analysis](https://multi-model-food-classification-v5we.onrender.com/) &nbsp; [![Live Demo](https://img.shields.io/badge/Live%20Demo-00C853?style=flat-square&logo=render&logoColor=white)](https://multi-model-food-classification-v5we.onrender.com/)
 
+> 34-class food image classifier benchmarking CNN, VGG16, and ResNet50 — with a Streamlit UI
 
-### 🔹 [Email Spam Classifier — NLP](https://github.com/krishna-gunda/YOUR-REPO-LINK)
+- Trained **CNN**, **VGG16**, and **ResNet50** on a 34-class food dataset using PyTorch with transfer learning and fine-tuning; ResNet50 delivered the best overall performance
+- Built a complete CV pipeline — preprocessing, augmentation (flips, rotations, color jitter), train/val/test splits, and cross-architecture benchmarking
+- Integrated a nutritional analysis module displaying calories, protein, fats, and carbs for each predicted class
 
-> Complete NLP pipeline using TF-IDF + Naive Bayes on 5,572 real emails
+`PyTorch` `TensorFlow` `CNN` `VGG16` `ResNet50` `Streamlit` `OpenCV`
 
-- Built end-to-end text preprocessing pipeline: lowercasing → punctuation removal → stopword filtering → **lemmatization**
-- Vectorized text using **TF-IDF** and trained a **Gaussian Naive Bayes** classifier
-- Achieved strong accuracy on both train and test splits
+---
 
-`Python` `NLTK` `Scikit-learn` `TF-IDF` `Naive Bayes`
+### 🔹 [AI-Powered Customer Churn Prediction & Retention System](https://ai-powered-customer-retention-prediction-ld42.onrender.com/) &nbsp; [![Live Demo](https://img.shields.io/badge/Live%20Demo-00C853?style=flat-square&logo=render&logoColor=white)](https://ai-powered-customer-retention-prediction-ld42.onrender.com/)
+
+> End-to-end churn prediction with explainable AI — deployed as a REST API, 87.4% accuracy
+
+- Built ensemble models (**XGBoost**, Random Forest, Logistic Regression) on 9,000+ customer records, achieving **87.4% accuracy** on held-out test data
+- Applied **SHAP** explainability to surface top churn drivers and communicate model decisions
+- Deployed as a **Flask REST API** serving real-time churn probability scores, containerized with **Docker**
+
+`Python` `XGBoost` `Flask` `SHAP` `GridSearchCV` `Docker`
 
 ---
 
 ## 💼 Experience
 
-**Data Scientist Intern — Vihara Tech, Hyderabad** *(Sep 2025 – Present)*
+**Data Scientist Intern — Vihara Tech, Hyderabad** *(Sep 2025 – Apr 2026)*
 
-- Developed end-to-end ML pipelines using Python, Scikit-learn, Pandas, and SQL for business analytics
-- Built classification & regression models with hyperparameter tuning via GridSearchCV
-- Designed and deployed REST APIs using Flask for real-time ML inference
-- Performed EDA, feature engineering, and model evaluation
-- Collaborated on AI-driven analytics dashboards and scalable ML solutions
+- Built and maintained ML pipelines for predictive analytics; engineered features using Pandas and NumPy
+- Trained and optimized classification/regression models; tracked experiments with **MLflow** and versioned data with **DVC**
+- Integrated ML inference endpoints into REST APIs for real-time prediction serving
+- Contributed to NLP and Computer Vision workstreams using scikit-learn, PyTorch, and OpenCV on Linux
 
 ---
 
 ## 📜 Certifications
 
-- 🏆 **Data Scientist Internship Certificate** — Vihara Tech
-- 🏆 **Deloitte Data Analytics Job Simulation** — Forage
+- 🏆 **Data Scientist Internship Certificate** — Vihara Tech (2025)
+- 🏆 **Data Analytics Virtual Simulation** — Deloitte via Forage
 
 ---
 
