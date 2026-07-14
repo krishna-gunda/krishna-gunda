@@ -115,7 +115,7 @@ krishna = {
 
 ## 💼 AI/ML Training
 
-**AI/ML Trainee — Vihara Tech, Hyderabad** *(Sep 2025 – Apr 2026)*
+**AI/ML Trainee — Vihara Tech, Hyderabad** *(Jan 2026 – July 2026)*
 
 - Successfully completed a 6-month intensive training program in Artificial Intelligence, Machine Learning, Deep Learning, NLP, Generative AI, and Retrieval-Augmented Generation (RAG).
 - Developed multiple end-to-end AI/ML projects using Python, SQL, Scikit-learn, TensorFlow, PyTorch, Flask, and Streamlit.
