@@ -113,14 +113,15 @@ krishna = {
 
 ---
 
-## 💼 Experience
+## 💼 AI/ML Training
 
-**Data Scientist Intern — Vihara Tech, Hyderabad** *(Sep 2025 – Apr 2026)*
+**AI/ML Trainee — Vihara Tech, Hyderabad** *(Sep 2025 – Apr 2026)*
 
-- Built and maintained ML pipelines for predictive analytics; engineered features using Pandas and NumPy
-- Trained and optimized classification/regression models; tracked experiments with **MLflow** and versioned data with **DVC**
-- Integrated ML inference endpoints into REST APIs for real-time prediction serving
-- Contributed to NLP and Computer Vision workstreams using scikit-learn, PyTorch, and OpenCV on Linux
+- Successfully completed a 6-month intensive training program in Artificial Intelligence, Machine Learning, Deep Learning, NLP, Generative AI, and Retrieval-Augmented Generation (RAG).
+- Developed multiple end-to-end AI/ML projects using Python, SQL, Scikit-learn, TensorFlow, PyTorch, Flask, and Streamlit.
+- Applied data preprocessing, exploratory data analysis (EDA), feature engineering, model training, hyperparameter tuning, model evaluation, and deployment techniques on public datasets.
+- Built and deployed machine learning applications, including Customer Churn Prediction, Food Classification, and RAG-based AI solutions, following industry-standard development practices.
+- Gained hands-on experience with Git, GitHub, MLflow, DVC, LangChain, ChromaDB, REST APIs, and model deployment while strengthening practical implementation and problem-solving skills.
 
 ---
 
