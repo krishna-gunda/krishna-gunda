@@ -127,7 +127,7 @@ krishna = {
 
 ## 📜 Certifications
 
-- 🏆 **Data Scientist Internship Certificate** — Vihara Tech (2025)
+- 🏆 **Data Science & Artificial Intelligence Training Certificate** — Vihara Tech (2026)
 - 🏆 **Data Analytics Virtual Simulation** — Deloitte via Forage
 
 ---
